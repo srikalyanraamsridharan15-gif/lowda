@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Analytics Practice Site</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5KWD845P7V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-5KWD845P7V');
+  </script>
+
+</head>
+<body>
+
+  <h2>Welcome to Analytics Practice Site</h2>
+  <p>This site is used for Google Analytics Practice.</p>
+
+  <button id="buyBtn">PRESS</button>
+
+  <!-- Optional: Button click tracking -->
+  <script>
+    document.getElementById("buyBtn").addEventListener("click", function () {
+      gtag('event', 'button_click', {
+        event_category: 'engagement',
+        event_label: 'Press Button'
+      });
+    });
+  </script>
+
+</body>
+</html>

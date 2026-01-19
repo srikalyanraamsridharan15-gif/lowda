@@ -1,2 +1,0 @@
-# lowda
-my lowda
